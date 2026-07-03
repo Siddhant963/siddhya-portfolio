@@ -17,9 +17,7 @@ export default function Footer() {
 
           {/* Brand */}
           <div className="md:col-span-1">
-            <div className="font-sora text-xl font-bold text-white mb-4">
-              Siddhya<span className="text-electric-blue">.</span>
-            </div>
+            <img src="/screen.png" alt="Siddhya Technology" className="h-10 w-auto mb-4" />
             <p className="text-on-surface-variant mb-2 font-inter text-sm">Complete IT Solutions &mdash; From Idea to Launch</p>
             <p className="text-on-surface-variant mb-1 font-inter text-sm">Jabalpur, Madhya Pradesh, India</p>
             <a href="https://siddhyatechnology.in" target="_blank" rel="noopener" className="text-electric-blue font-inter text-sm hover:underline mb-6 block">

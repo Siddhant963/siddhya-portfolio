@@ -2,7 +2,7 @@ const stats = [
   { value: '50+',      label: 'Projects Delivered' },
   { value: '20+',      label: 'Expert Developers'  },
   { value: '6+',       label: 'Tech Stacks'        },
-  { value: 'Pan‑India',label: 'Global Reach'       },
+  { value: 'Global',   label: 'We Serve All'       },
 ]
 
 const tech = ['Python','Java','Node.js','React','Flutter','ERPNext','MySQL','AWS','Docker','React Native']

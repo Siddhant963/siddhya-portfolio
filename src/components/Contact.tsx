@@ -52,7 +52,7 @@ export default function Contact() {
 
             <div className="space-y-6">
               {[
-                { icon: 'location_on', label: 'Headquarters', value: 'Jabalpur, Madhya Pradesh, India — 482001', href: null },
+                { icon: 'location_on', label: 'Headquarters', value: 'Jabalpur, Madhya Pradesh, India — 483001', href: null },
                 { icon: 'mail', label: 'Email', value: 'siddhyatechnology@gmail.com', href: 'mailto:siddhyatechnology@gmail.com' },
                 { icon: 'language', label: 'Website', value: 'siddhyatechnology.in', href: 'https://siddhyatechnology.in' },
               ].map((item) => (

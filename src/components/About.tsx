@@ -98,7 +98,7 @@ export default function About() {
 
         {/* Team */}
         <div>
-          <h2 className="font-sora text-4xl font-bold text-white mb-10">Meet the Team</h2>
+          <h2 className="font-sora text-4xl font-bold text-white mb-10">Meet Our Dev Team</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {team.map((member) => (
               <div key={member.name} className="glass-card p-6 rounded-2xl flex items-center gap-5 group hover:-translate-y-1 transition-transform duration-300">
@@ -112,6 +112,18 @@ export default function About() {
                 </div>
               </div>
             ))}
+
+            {/* Wider team */}
+            <div className="glass-card p-6 rounded-2xl flex items-center gap-5 group hover:-translate-y-1 transition-transform duration-300 border-electric-blue/20">
+              <div className="w-14 h-14 rounded-xl bg-electric-blue/20 flex items-center justify-center shrink-0 group-hover:bg-electric-blue/30 transition-colors">
+                <span className="font-sora font-bold text-electric-blue text-lg">20+</span>
+              </div>
+              <div>
+                <div className="font-sora font-bold text-white">20+ Devs</div>
+                <div className="text-accent-teal text-sm font-bold font-inter mb-1">& Growing</div>
+                <div className="text-on-surface-variant text-xs font-inter">Engineers across the full stack</div>
+              </div>
+            </div>
           </div>
         </div>
 

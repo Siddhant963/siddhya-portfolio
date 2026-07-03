@@ -53,28 +53,14 @@ export default function Work() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((p) => (
-            <div key={p.title} className="group cursor-pointer">
-              <div className="relative rounded-2xl overflow-hidden aspect-video mb-5 bg-surface-container">
-                {p.img ? (
-                  <img
-                    src={p.img}
-                    alt={p.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                ) : (
-                  <div className="flex items-center justify-center w-full h-full">
-                    <span className="material-symbols-outlined text-electric-blue text-6xl">{p.icon}</span>
-                  </div>
-                )}
-                <div className="absolute inset-0 bg-gradient-to-t from-deep-navy to-transparent opacity-60" />
-              </div>
-              <div className="text-xs font-bold tracking-widest text-accent-teal mb-1 font-inter uppercase">
+            <div key={p.title} className="group glass-card rounded-2xl p-6 hover:-translate-y-1 transition-transform duration-300">
+              <div className="text-xs font-bold tracking-widest text-accent-teal mb-2 font-inter uppercase">
                 {p.tag}
               </div>
               <h4 className="font-sora text-xl font-bold text-white group-hover:text-electric-blue transition-colors">
                 {p.title}
               </h4>
-              <p className="text-sm text-on-surface-variant mt-1 font-inter">{p.desc}</p>
+              <p className="text-sm text-on-surface-variant mt-2 font-inter">{p.desc}</p>
             </div>
           ))}
         </div>
