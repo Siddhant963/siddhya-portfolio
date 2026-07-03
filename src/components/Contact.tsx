@@ -90,6 +90,23 @@ export default function Contact() {
                   </a>
                 </div>
               </div>
+
+              <div className="flex items-start gap-4">
+                <div className="p-3 bg-electric-blue/10 rounded-xl shrink-0">
+                  <span className="material-symbols-outlined text-electric-blue">share</span>
+                </div>
+                <div>
+                  <div className="font-bold text-white mb-1 font-sora">LinkedIn</div>
+                  <a
+                    href="https://www.linkedin.com/company/siddhya-technology-pvt-ltd/?viewAsMember=true"
+                    target="_blank"
+                    rel="noopener"
+                    className="text-on-surface-variant hover:text-electric-blue transition-colors font-inter text-sm"
+                  >
+                    Siddhya Technology Pvt Ltd
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
 
