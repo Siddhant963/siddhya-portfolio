@@ -44,7 +44,7 @@ export default function Navbar() {
       <div className="flex justify-between items-center max-w-site mx-auto px-gutter py-4">
         {/* Logo */}
         <a href="#home" aria-label="Siddhya Technology — Home" className="inline-flex items-center">
-          <img src="/screen.png" alt="Siddhya Technology" className="h-9 w-auto" />
+          <img src="/screen.png" alt="Siddhya Technology" className="h-9 w-auto brightness-0 invert" />
         </a>
 
         {/* Desktop links */}
