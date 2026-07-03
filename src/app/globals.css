@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* ── Design tokens ── */
+:root {
+  --background:            #101416;
+  --surface-navy:          #0D1B2A;
+  --deep-navy:             #0A1128;
+  --electric-blue:         #0066FF;
+  --accent-teal:           #00C9A7;
+  --on-surface:            #e0e3e6;
+  --on-surface-variant:    #c2c6d8;
+  --outline:               #8c90a1;
+  --outline-variant:       #424656;
+  --surface-container:     #1d2022;
+}
+
+/* ── Base ── */
+html { scroll-behavior: smooth; }
+body {
+  background-color: var(--background);
+  color: var(--on-surface);
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ── Tech-grid background pattern ── */
+.tech-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* ── Glassmorphism card ── */
+.glass-card {
+  background: rgba(13, 27, 42, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,.07);
+  transition: border-color .3s ease, transform .3s ease, box-shadow .3s ease;
+}
+.glass-card:hover {
+  border-color: rgba(0,102,255,.4);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 40px -10px rgba(0,102,255,.18);
+}
+
+/* ── Hero radial glow ── */
+.hero-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(0,102,255,.15) 0%, transparent 70%);
+}
+
+/* ── Material Symbols ── */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* ── Ticker animation ── */
+@keyframes ticker {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-ticker { animation: ticker 30s linear infinite; }
+
+/* ── Scroll reveal ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── Active nav ── */
+.nav-active {
+  color: #0066FF !important;
+  font-weight: 700;
+  border-bottom: 2px solid #0066FF;
+  padding-bottom: 3px;
+}
