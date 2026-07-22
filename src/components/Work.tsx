@@ -24,6 +24,12 @@ const projects = [
     img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBan-UppmTDmOqIySrPj8nFD2cpZtJokKS7sB5g6DbkjL9J6prfheUmR8bEGgrnOteyC62YS1CiQksA9CjW2h57muf2DifVBUmLD_gbr0mMlTuDUAXaxj1DUwUzPUAMIeyxyIgtV_ZoaiJ3yExUuW0R8SFtt0k9d5xnNAPcw7CL6riXD6mveMIiCpqCmdPyaXhrweV6fZM1bbIogL6Ez2tPfAc94s6kOMIRmcf2SB3sMgTWZ24-Ks5B',
   },
   {
+    tag: 'E-Commerce',
+    title: 'TrustFolio',
+    desc: 'Deal-discovery web & Android app that scrapes Amazon, Flipkart, and Croma to surface the best electronics deals within your budget.',
+    img: '/logos/trustfolio.png',
+  },
+  {
     tag: 'CRM',
     title: 'LeadFlow CRM',
     desc: 'Custom sales pipeline and client management portal for a logistics company.',
@@ -54,6 +60,13 @@ export default function Work() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((p) => (
             <div key={p.title} className="group glass-card rounded-2xl p-6 hover:-translate-y-1 transition-transform duration-300">
+              {p.img ? (
+                <img src={p.img} alt={`${p.title} logo`} className="w-12 h-12 rounded-xl object-cover mb-5" />
+              ) : p.icon ? (
+                <div className="w-12 h-12 rounded-xl bg-accent-teal/10 flex items-center justify-center mb-5">
+                  <span className="material-symbols-outlined text-accent-teal">{p.icon}</span>
+                </div>
+              ) : null}
               <div className="text-xs font-bold tracking-widest text-accent-teal mb-2 font-inter uppercase">
                 {p.tag}
               </div>
