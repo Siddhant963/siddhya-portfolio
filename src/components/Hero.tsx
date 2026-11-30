@@ -22,8 +22,8 @@ export default function Hero() {
           </h1>
 
           <p className="text-lg text-on-surface-variant max-w-xl leading-relaxed font-inter">
-            We build enterprise-grade software, mobile apps, and ERP systems for businesses
-            across India &mdash; turning ideas into scalable products.
+            We provide global IT staffing, business process automation, and custom software development
+            for startups and enterprises across the USA, UK, Europe, the Middle East, and India.
           </p>
 
           <div className="flex flex-wrap gap-4">

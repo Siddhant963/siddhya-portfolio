@@ -53,7 +53,7 @@ export default function Contact() {
             <div className="space-y-6">
               {[
                 { icon: 'location_on', label: 'Headquarters', value: 'Jabalpur, Madhya Pradesh, India — 483001', href: null },
-                { icon: 'mail', label: 'Email', value: 'siddhyatechnology@gmail.com', href: 'mailto:siddhyatechnology@gmail.com' },
+                { icon: 'mail', label: 'Email', value: 'support@siddhyatechnology.in', href: 'mailto:support@siddhyatechnology.in' },
                 { icon: 'language', label: 'Website', value: 'siddhyatechnology.in', href: 'https://siddhyatechnology.in' },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-4">
@@ -155,7 +155,7 @@ export default function Contact() {
               )}
               {status === 'error' && (
                 <p className="text-center text-red-400 font-inter text-sm">
-                  Something went wrong. Please email us directly at siddhyatechnology@gmail.com
+                  Something went wrong. Please email us directly at support@siddhyatechnology.in
                 </p>
               )}
             </form>

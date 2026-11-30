@@ -39,7 +39,7 @@ export default function Footer() {
                 },
                 {
                   icon: 'mail',
-                  href: 'mailto:siddhyatechnology@gmail.com',
+                  href: 'mailto:support@siddhyatechnology.in',
                   hover: 'hover:bg-electric-blue',
                   label: 'Email',
                 },
@@ -83,8 +83,8 @@ export default function Footer() {
             <h4 className="font-sora font-bold text-white mb-5">Get in Touch</h4>
             <ul className="space-y-3 font-inter text-sm text-on-surface-variant">
               <li>
-                <a href="mailto:siddhyatechnology@gmail.com" className="hover:text-accent-teal transition-colors">
-                  siddhyatechnology@gmail.com
+                <a href="mailto:support@siddhyatechnology.in" className="hover:text-accent-teal transition-colors">
+                  support@siddhyatechnology.in
                 </a>
               </li>
               <li>

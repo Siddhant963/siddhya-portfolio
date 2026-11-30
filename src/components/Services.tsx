@@ -13,9 +13,15 @@ const services = [
   },
   {
     icon: 'terminal', color: 'blue',
-    title: 'Custom Software',
-    desc: 'Tailored software solutions designed to solve your unique business challenges with precision engineering.',
-    points: ['Business process automation', 'Scalable architecture', 'API integrations'],
+    title: 'Custom Software Development',
+    desc: 'Tailored software solutions for global businesses, including web platforms, enterprise applications, SaaS products, and system integrations.',
+    points: ['Custom business applications', 'Scalable cloud architecture', 'API and third-party integrations'],
+  },
+  {
+    icon: 'sync_alt', color: 'teal',
+    title: 'Business Automation',
+    desc: 'Workflow, document, CRM, ERP, and operational automation that reduces manual work and improves efficiency.',
+    points: ['Workflow automation', 'System and data integration', 'Process optimization'],
   },
   {
     icon: 'hub', color: 'teal',
@@ -44,8 +50,8 @@ const services = [
   {
     icon: 'person_add', color: 'teal',
     title: 'IT Staffing',
-    desc: 'Bridge the talent gap with vetted, elite tech professionals available for contract or full-time roles.',
-    points: ['Pre-vetted developers', 'Flexible engagement models', 'Quick onboarding'],
+    desc: 'Bridge the talent gap with vetted developers and IT professionals available for contract, project, or full-time roles worldwide.',
+    points: ['Pre-vetted global talent', 'Contract and dedicated teams', 'Quick onboarding'],
   },
   {
     icon: 'ads_click', color: 'blue',
